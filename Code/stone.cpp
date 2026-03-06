@@ -3,6 +3,7 @@
 #include "stone.h" 
 using namespace std;
 
+#define author "ABC"
 void get_help() {
-    cout << "Privet" << endl;
+    cout << "Privet " << author  << endl;
 }
